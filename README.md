@@ -69,6 +69,8 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 Set `ANDROID_HOME` or `apps/android/local.properties`. Package `co.indigloo.mentor`, Android 8+. Release signing keys are not included.
 
+Optional dev-only Firebase configuration staging: see [Firebase Android development bootstrap](docs/FIREBASE_ANDROID_DEV.md). The offline build does not require Firebase config or networking.
+
 ## GitHub Actions
 
 Path-filtered CI is authored at [`docs/ci/ci.yml`](docs/ci/ci.yml) (api / web / android / docs + aggregate `ci-ok`). The initial push could not write `.github/workflows/` because the available OAuth token lacks the `workflow` scope. Copy that file into `.github/workflows/ci.yml` with a credential that has `workflow` scope to turn Actions on (see [`.github/README.md`](.github/README.md)).
