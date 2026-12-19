@@ -7,6 +7,8 @@
 .gradle/
 **/build/
 local.properties
+# Per-environment Firebase Android configuration; never publish in this public repo.
+**/google-services.json
 *.apk
 *.aab
 
